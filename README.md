@@ -47,7 +47,7 @@ Python 3.12, FastAPI, PostgreSQL, PySpark, pgvector, LangGraph, MCP, Ollama
 Requires Git and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/<your-username>/data-copilot.git
+git clone https://github.com/Arpit70001/data-copilot.git
 cd data-copilot
 uv venv --python 3.12
 source .venv/bin/activate
