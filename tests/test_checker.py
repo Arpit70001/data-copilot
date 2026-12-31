@@ -13,3 +13,7 @@ def test_rejects_delete():
     assert not is_select("DELETE FROM sales.orders")
 
 
+
+
+def test_broken_on_purpose():
+    assert is_select("DELETE FROM sales.orders")
